@@ -1,5 +1,5 @@
 body{
-    background-color: #F6F2E9;
+    background-color: #F2F0E7;
     margin: 0;
     font-family: Georgia, 'Times New Roman', Times, serif;
 }
@@ -9,40 +9,123 @@ body{
     font-size: 50px;
     margin-left: auto;
     margin-left:1200px; /* mesmo alinhamento dos botões */
-    margin-top: 320px;   /* sobe o texto para ficar em cima */
+    margin-top: 210px;   /* sobe o texto para ficar em cima */
 }
 
-#Criar{
-    color: #F9F7F2;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    width: 350px;
-    height: 50px;
-    background-color: #8AA678;
-    border-radius: 10px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+#Frase{
+     color: #C16647;
+    font-size: 20px;
     margin-left: auto;
-    margin-right: 350px;
-    margin-top: 20px; /* espaço abaixo do texto */
+    margin-left:1200px; /* mesmo alinhamento dos botões */
+    margin-top: 20px;   /* sobe o texto para ficar em cima */
 }
 
-#Entrar{
-    color: #F9F7F2;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    width: 350px;
-    height: 50px;
-    background-color: #8AA678;
-    border-radius: 10px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-left: auto;
-    margin-right: 350px;
-    margin-top: 20px;
+.card-cadastro {
+  width: 400px;
+  background-color: #F6F2E9;
+  border: 2px solid #8AA678;
+  border-radius: 15px;
+  padding: 30px;
+
+  margin-left: auto;
+  margin-right: 255px;
+  margin-top: -380px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
 }
+
+.texto-cadastro {
+  color: #C16647;
+  font-size: 18px;
+  text-align: center;
+}
+
+/* Inputs */
+.card-cadastro input {
+  height: 45px;
+  border-radius: 8px;
+  border: 1.5px solid #8AA678;
+  padding-left: 12px;
+  font-size: 14px;
+  outline: none;
+}
+
+.card-cadastro input:focus {
+  border-color: #C16647;
+}
+
+/* Botão criar */
+.btn-criar {
+  height: 50px;
+  background-color: #F6F2E9;
+  color: #8AA678;
+  border: 2px solid #8AA678;
+  border-radius: 10px;
+  cursor: pointer;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  transition: all 0.3s ease;
+  font-size: large;
+}
+
+.btn-criar:hover {
+  background-color: #8AA678;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Botão entrar */
+.btn-entrar {
+  height: 50px;
+  background-color: #8AA678;
+  color: #F9F7F2;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  transition: all 0.3s ease;
+  font-size: large;
+}
+
+.btn-entrar:hover {
+  transform: scale(1.05);
+}
+
 
 #Logo{
-    margin-left: 350px;
-    margin-top: -250px;
+    background-color: #C16647;
+    width: 2px;
+    margin-left: 400px;
+    margin-top: -100px;
 }
+
+#Logo img{
+width: 550px;   /* ajuste aqui */
+  height: auto;   /* mantém proporção */
+  display: block;
+}
+
+#Papagaio {
+  position: absolute;
+  top: 0;
+  left: 75.5%;
+  width: 350px;
+  height: auto;
+  transform: scale(1.5);
+  transform-origin: top right;
+}
+
+#Macaco{
+     position: absolute;
+  top: 77%;
+  left: 9%;
+  width: 350px;
+  height: auto;
+  transform: scale(1.5);
+  transform-origin: top right;
+}
+
+
+
+
