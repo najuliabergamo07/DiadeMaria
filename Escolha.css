@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+}
+
+/* FUNDO */
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: 'Georgia', 'Garamond', serif;
+
+  background-image: url("imgEscolha/Azuleijo.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* CAIXA PRINCIPAL */
+#Caixa {
+  height: 750px;
+  width: 100%;
+  max-width: 540px;
+  background-color: rgba(246, 242, 233, 0.98);
+  border: 3px solid #8AA678;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+
+  padding: 50px 50px 30px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;  /* Mudei para flex-start para controlar melhor */
+  gap: 0;  /* Removi o gap para controlar espaçamentos manualmente */
+  overflow: hidden;
+}
+
+/* TEXTO */
+#boas {
+  color: #C16647;
+  font-size: 42px;
+  font-weight: 600;
+  margin: 0;
+  margin-top: 50px;
+  margin-bottom: 80px;  /* AJUSTE ESTE VALOR PARA MOVER OS BOTÕES PARA BAIXO */
+  text-align: center;
+  letter-spacing: 0.5px;
+  align-self: center;
+}
+
+/* BOTÕES - SEMPRE CENTRALIZADOS */
+.btn-contratar,
+.btn-trabalho {
+  width: 100%;
+  max-width: 440px;
+  height: 58px;
+  font-size: 17px;
+  font-weight: 500;
+  border-radius: 12px;
+  cursor: pointer;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: all 0.25s ease;
+  border: 2px solid transparent;
+  letter-spacing: 0.3px;
+  align-self: center;
+}
+
+.btn-contratar {
+  background-color: transparent;
+  color: #8AA678;
+  border: 2px solid #8AA678;
+  margin-bottom: 24px;  /* ESPAÇAMENTO ENTRE OS BOTÕES */
+}
+
+.btn-contratar:hover {
+  background-color: #8AA678;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(138, 166, 120, 0.3);
+}
+
+.btn-trabalho {
+  background-color: #8AA678;
+  color: #FFFFFF;
+  border: 2px solid #8AA678;
+  margin-bottom: 0px;  /* Removi o espaço aqui */
+}
+
+.btn-trabalho:hover {
+  background-color: #769963;
+  border-color: #769963;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(138, 166, 120, 0.4);
+}
+
+.btn-contratar:active,
+.btn-trabalho:active {
+  transform: translateY(0);
+}
+
+/* IMAGEM DA ONÇA - POSIÇÃO INDEPENDENTE */
+#onca {
+  width: 240px;
+  max-width: 100%;
+  display: block;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.1));
+  align-self: flex-start;
+  position: absolute;  /* Posição absoluta para ficar independente */
+  bottom: 30px;  /* Distância do fundo da caixa */
+  
+  /* AQUI VOCÊ PODE AJUSTAR A POSIÇÃO MANUALMENTE */
+  margin-left: -90px;   /* Ajuste para mover horizontal */
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 600px) {
+  #Caixa {
+    padding: 40px 30px 25px;
+    max-width: 90%;
+  }
+
+  #boas {
+    font-size: 36px;
+    margin-bottom: 60px;
+  }
+
+  .btn-contratar {
+    margin-bottom: 20px;
+  }
+
+  .btn-trabalho {
+    margin-bottom: 0px;
+  }
+
+  .btn-contratar,
+  .btn-trabalho {
+    height: 52px;
+    font-size: 16px;
+  }
+
+  #onca {
+    width: 200px;
+  }
+}
